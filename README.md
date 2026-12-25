@@ -1,2 +1,2 @@
 # zoom-photo
-Adhik sachan ji 😇😍 
+Advik sachan ji 😇😍 
